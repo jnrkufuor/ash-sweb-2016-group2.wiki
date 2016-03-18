@@ -1,0 +1,1 @@
+To Delete uploaded files that are no longer relevant to your application for whatever reason, all you have to do is visit the delete page. By doing this, you will have access to all the files you have uploaded to your account. Beside each file name is a delete action. If you click this, you will delete your file from the system.
