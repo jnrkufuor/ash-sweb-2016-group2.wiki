@@ -1,3 +1,5 @@
+# IRB WEB APPLICATION
+
 Welcome to the ash-sweb-2016-group2 wiki!
 We are Group 2 and our project is on the Institutional Review Board Of Ashesi University.
 The IRB is responsible for giving the go ahead on Human Testing with regards to projects on the Ashesi University Campus
