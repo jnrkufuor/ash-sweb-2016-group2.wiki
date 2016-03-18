@@ -1,4 +1,6 @@
 #IRB WEB APPLICATION
+.center[Centered text] 
+
 ![](http://www.irbservices.com/irbservices/Home_files/IRBS%20Master%20Logo.png) 
 
 Welcome to the ash-sweb-2016-group2 wiki!
