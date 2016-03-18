@@ -1,1 +1,2 @@
 Login and Sign Up Page
+This is the first page to our project. What a user does here is he enters his userID and password if he is an existing user to gain access to the dashboard page where he can use other functionalities. If the user is a new user, the user would then sign up. By signing up, the user can then sign in. 
