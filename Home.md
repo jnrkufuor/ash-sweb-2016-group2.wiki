@@ -1,5 +1,4 @@
-#IRB WEB APPLICATION
-.center[Centered text] 
+#IRB WEB APPLICATION 
 
 ![](http://www.irbservices.com/irbservices/Home_files/IRBS%20Master%20Logo.png) 
 
