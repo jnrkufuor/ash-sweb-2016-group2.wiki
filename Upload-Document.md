@@ -4,3 +4,5 @@
 
 >To upload a File (usualy and Informed Consent Form) to support the application, browse through local computer and select file to uploaded. File format must be in '.txt', '.pdf', '.docx' or '.xlsx'. The file size must not exceed 5MB. The file is saved as a binary file and added as a MediumBlob file format onto the Informed_Consent_Form table in the IRB Database created.
 
+>Branch for code on Uploading a Document is H_Taylor
+
