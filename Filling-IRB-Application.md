@@ -1,1 +1,0 @@
-This functional requirement enables the user to access the application form and fill it online. The user can go back and forth through the different segments of the application form and submit their answers when they have successfully completed the form. 
