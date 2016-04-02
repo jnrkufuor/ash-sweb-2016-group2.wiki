@@ -1,1 +1,1 @@
-To access the IRB application form and fill it online, visit the  submit application page. The user can go back and forth through the different segments of the application form and submit their answers when they have successfully completed the form. 
+To access the IRB application form and fill it online, visit the  submit application page. You can go back and forth through the different segments of the application form and submit their answers when they have successfully completed the form. 
