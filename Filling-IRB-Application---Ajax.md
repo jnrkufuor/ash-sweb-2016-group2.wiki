@@ -1,0 +1,5 @@
+This implementation done using ajax adds more flexibility and functionality to the action of filling and submitting the IRB form. In this implementation, the IRB applicant has the option of saving after inputting data on each page, via the save button. When saving has been completed, the time at which the data was saved is displayed on top of the page as well as in a dialog box. 
+
+The applicant can navigate through the pages using the back and next buttons and will can view data they have previously entered as they do so. In order to prevent applicants from entering blanks into the database, applicants are not allowed to advance in the application unless all required fields are filled and the blank fields are highlighted. 
+
+The applicant can decide to either save the application as a draft and return later to complete it, or go ahead and make a submission.
