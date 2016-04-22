@@ -1,4 +1,4 @@
-#**Upload a Document**
+#**Upload a Document (AJAX added)**
 
 ![](https://workmate.southeasternrailway.co.uk/data/workspaces/help-en/attachments/attached_files:20121115040944-78-12863/scaled/uploadfiles.png)
 
