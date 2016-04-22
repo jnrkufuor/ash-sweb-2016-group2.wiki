@@ -1,0 +1,1 @@
+Ajax delete allows a user to delete a User or an Admin without reloading the page. When the user hovers over the delete button, it turns gray and the user can then delete that specific person.
