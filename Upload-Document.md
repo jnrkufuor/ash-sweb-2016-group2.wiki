@@ -6,3 +6,6 @@
 
 >Branch for code on Uploading a Document is H_Taylor
 
+>An implementation for uploading a document to the database from a form without a page refresh has been added.
+The code for this implementation is in the branch FileUploadAjax, and the file to be tested on is the 'benefits.php' file in the Submission Folder. The File Upload form is at the bottom of the page.
+
